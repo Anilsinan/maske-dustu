@@ -1,3 +1,3 @@
 # Maske Düştü
 
-Oyunun web sayfaları: [gizlilik](https://slechepar.github.io/maske-dustu/gizlilik/), [koşullar](https://slechepar.github.io/maske-dustu/kosullar/), [destek](https://slechepar.github.io/maske-dustu/destek/).
+Oyunun web sayfaları: [gizlilik](https://caktirmaapp.com/gizlilik/), [koşullar](https://caktirmaapp.com/kosullar/), [destek](https://caktirmaapp.com/destek/).
